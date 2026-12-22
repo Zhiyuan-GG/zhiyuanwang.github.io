@@ -33,6 +33,7 @@ I am very excited about potential collaboration opportunities! If you share simi
 
 <div style="max-height:280px; overflow-y:auto; border:1px solid #ccc; padding:10px;">
   <ul>
+    <li><em>2026.12</em>: One paper was accepted by ICLR 2027.</li>
     <li><em>2026.11</em>: One paper was accepted by Engineering Applications of Artificial Intelligence.</li>
     <li><em>2026.08</em>: Two papers were accepted by EMNLP 2026.</li>
     <li><em>2026.06</em>: One paper was accepted by MICCAI 2026.</li>
@@ -50,11 +51,11 @@ I am very excited about potential collaboration opportunities! If you share simi
 
 # 📚 Selected Publications 
 (\*corresponding author; $^\dagger$equal contribution)
-1. Yuanchang Ye, **Zhiyuan Wang**, Hao Cheng, Weiyu Chen, Bhavya Kailkhura, Yu Liu, Kaidi Xu. Score-Stratified Risk Control for Selective Prediction in Large Language Models. <span style="color:red">*Arxiv Incoming*</span>, 2026.
+1. Yuanchang Ye, **Zhiyuan Wang**, Hao Cheng, Weiyu Chen, Bhavya Kailkhura, Yu Liu, Kaidi Xu. [Score-Stratified Risk Control for Large Language Models under Distribution Shift](https://arxiv.org/abs/2612.33482). <span style="color:red">*Preprint*</span>, 2026.
 
 1. **Zhiyuan Wang**$^\dagger$, Yuanchang Ye$^\dagger$, Jiahao Yuan, Jinghao Duan, Xiaoshuang Shi, Weijun Xie, Ye Wei, Kaidi Xu. [Stability-Compensated Threshold Calibration for Selection-Conditioned Risk Control in Large Language Models](https://arxiv.org/abs/2611.21384). <span style="color:red">*Preprint*</span>, 2026.
 
-1. **Zhiyuan Wang**$^\dagger$, Binyu Tan$^\dagger$, Yu Wang$^\dagger$, Junyi Shen, Li Jiang, Xiaofeng Zhu, Kaidi Xu, Heng Tao Shen, Xiaoshuang Shi. Risk Control Across Routing and Specialist Models in Medical AI. <span style="color:red">*Arxiv Incoming*</span>, 2026.
+1. **Zhiyuan Wang**$^\dagger$, Binyu Tan$^\dagger$, Yu Wang$^\dagger$, Junyi Shen, Li Jiang, Xiaofeng Zhu, Kaidi Xu, Heng Tao Shen, Xiaoshuang Shi. [Risk Control Across Routing and Specialist Models in Medical AI](https://arxiv.org/abs/2612.35058). <span style="color:red">*Preprint*</span>, 2026.
 
 1. Zijun Jia, Yuanchang Ye, Sen Jia, Yiyao Qian, Haoning Wang, Baojie Chen, Diyin Tang, Jinsong Yu\*, **Zhiyuan Wang**\*. [BalanceRAG: Joint Risk Calibration for Cascaded Retrieval-Augmented Generation](https://arxiv.org/abs/2605.20084). <span style="color:red">*Conference on Empirical Methods in Natural Language Processing (EMNLP)*</span>, Findings, 2026.
 
@@ -76,11 +77,11 @@ I am very excited about potential collaboration opportunities! If you share simi
 - National Scholarship (2021, 2022, 2025)
 - UESTC “Academic Youth” Graduate Student Honor Award (2025)
 - UESTC Outstanding Graduate Students (2024, 2025×2)
-- UESTC Scholarship for Outstanding Students (2023-2025)
+- UESTC Scholarship for Outstanding Students (2023, 2024, 2025)
 - CQUPT Honours Degrees (2023)
 - Provincial Merit Student (2022)
-- CQUPT First-class Scholarship (2020-2022)
-- CQUPT Merit Student (2020-2022)
+- CQUPT First-class Scholarship (2020, 2021, 2022)
+- CQUPT Merit Student (2020, 2021, 2022)
 
 # 👨‍🎓 Education
 - *Sep 2026 - Present*, City University of Hong Kong (CityUHK), Doctor of Data Science.
@@ -92,6 +93,17 @@ I am very excited about potential collaboration opportunities! If you share simi
 ICLR, NeurIPS, ACL, EMNLP, NAACL, EACL, AACL, AAAI, ACM MM, WWW, IJCAI, ICASSP, CIKM
 
 **Journal Reviewer:**
-IEEE Transactions on Image Processing (TIP), Transactions on Machine Learning Research (TMLR), Neural Networks (NN), ACM Computing Surveys (CSUR), Array, Information Processing and Management (IPM), Chemometrics and Intelligent Laboratory Systems (CILS), Neuroscience Bulletin (NB), Measurement (MEAS), Advanced Engineering Informatics (ADVEI)
+- IEEE Transactions on Image Processing
+- Transactions on Machine Learning Research
+- Neural Networks
+- ACM Computing Surveys
+- Array
+- Information Processing and Management
+- Chemometrics and Intelligent Laboratory Systems
+- Neuroscience Bulletin
+- Measurement
+- Advanced Engineering Informatics
+- Knowledge-Based Systems
+
 
 
