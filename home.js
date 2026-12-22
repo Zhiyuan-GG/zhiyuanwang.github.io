@@ -114,13 +114,18 @@ const paperList=$('#papers'),field=$('#search-field'),topicBar=$('#topic-state')
 let kind='all', area='';
 const filterMatches=p=>(!area||p.topics.includes(area))&&(kind==='all'||kind===p.venue.toLowerCase()||String(p.year)===kind);
 const normalized=s=>s.toLowerCase().replaceAll('²','2').replace(/[^a-z0-9]/g,'');
-const indexes=papers.map(p=>normalized([p.title,p.label,p.year,p.venue,p.authors,p.track,p.journal,p.booktitle,p.arxiv,p.citationAuthors,p.citationTitle,p.doi,...p.topics].join(' ')));
+// Keep field boundaries so a title ending in "s" cannot turn ConU into SConU.
+const indexes=papers.map(p=>[p.title,p.label,p.year,p.venue,p.authors,p.track,p.journal,p.booktitle,p.arxiv,p.citationAuthors,p.citationTitle,p.doi,...p.topics]
+  .filter(Boolean).map(value=>normalized(String(value))).join(' '));
+const labels=papers.map(p=>normalized(p.label));
 paperList.innerHTML=papers.map(publication).join('');
 function updatePapers(){
   const words=field.value.trim().split(/\s+/).map(normalized).filter(Boolean);
+  const exactLabel=words.join('');
+  const byLabel=exactLabel!==''&&labels.includes(exactLabel);
   let n=0;
   papers.forEach((p,i)=>{
-    const visible=filterMatches(p)&&words.every(w=>indexes[i].includes(w));
+    const visible=filterMatches(p)&&(byLabel?labels[i]===exactLabel:words.every(w=>indexes[i].includes(w)));
     $('#paper-'+p.id).hidden=!visible;
     if(visible)n++;
   });
