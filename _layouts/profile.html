@@ -15,13 +15,13 @@
   <link rel="preload" href="assets/Lora_400Regular.woff" as="font" type="font/woff" crossorigin>
   <link rel="preload" href="assets/DMSans_400Regular.woff" as="font" type="font/woff" crossorigin>
   <link rel="preload" href="assets/harbour.webp" as="image">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v={{ site.time | date: '%s' }}">
   <script>
     try { if(localStorage.getItem('zw-theme')==='dark') document.documentElement.dataset.theme='dark' } catch(e) {}
   </script>
-  <script defer src="content.js"></script>
-  <script defer src="illustrations.js"></script>
-  <script defer src="home.js"></script>
+  <script defer src="content.js?v={{ site.time | date: '%s' }}"></script>
+  <script defer src="illustrations.js?v={{ site.time | date: '%s' }}"></script>
+  <script defer src="home.js?v={{ site.time | date: '%s' }}"></script>
   <script>
     // Translate section bookmarks from the previous Jekyll layout.
     (() => {
