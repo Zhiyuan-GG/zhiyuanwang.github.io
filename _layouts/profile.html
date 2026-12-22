@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <link rel="canonical" href="https://zhiyuan-gg.github.io/zhiyuanwang.github.io/">
+  <meta property="og:title" content="Zhiyuan Wang · City University of Hong Kong">
+  <meta property="og:type" content="profile">
+  <meta property="og:url" content="https://zhiyuan-gg.github.io/zhiyuanwang.github.io/">
+  <meta property="og:image" content="https://zhiyuan-gg.github.io/zhiyuanwang.github.io/assets/harbour.webp">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Zhiyuan Wang · City University of Hong Kong</title>
+  <meta name="description" content="Zhiyuan Wang, PhD student in Data Science at City University of Hong Kong. Research on uncertainty quantification, conformal prediction and statistical risk control.">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" type="image/svg+xml" href="assets/seal.svg">
+  <link rel="preload" href="assets/Lora_400Regular.woff" as="font" type="font/woff" crossorigin>
+  <link rel="preload" href="assets/DMSans_400Regular.woff" as="font" type="font/woff" crossorigin>
+  <link rel="preload" href="assets/harbour.webp" as="image">
+  <link rel="stylesheet" href="style.css">
+  <script>
+    try { if(localStorage.getItem('zw-theme')==='dark') document.documentElement.dataset.theme='dark' } catch(e) {}
+  </script>
+  <script defer src="content.js"></script>
+  <script defer src="illustrations.js"></script>
+  <script defer src="home.js"></script>
+  <script>
+    // Translate section bookmarks from the previous Jekyll layout.
+    (() => {
+      const oldSections = new Map([
+        ['#about-me', '#about'], ['#-research', '#research'], ['#-news', '#news'],
+        ['#-selected-publications', '#publications'], ['#-honors-and-awards', '#awards'],
+        ['#-education', '#education'], ['#-academic-services', '#service']
+      ]);
+      function restoreSection() {
+        const anchor = oldSections.get(location.hash);
+        if (anchor) location.replace(anchor);
+      }
+      restoreSection();
+      window.addEventListener('hashchange', restoreSection);
+    })();
+  </script>
+  <noscript>
+    <style>
+      .overview,#publications,.background,#service,.navigation nav,.utilities,.skip,#copy-address,.bio p{display:none}
+      .plain-profile{margin-block:2em;line-height:1.7;overflow-wrap:anywhere}
+      .plain-profile h1{margin-top:1.25em;font-size:2rem}
+      .plain-profile ol,.plain-profile ul{padding-left:1.4em;list-style:revert}
+      .plain-profile li,.plain-profile p{margin-block:.75em}
+    </style>
+  </noscript>
+</head>
+<body>
+<a class="skip" href="#about">Skip to main content</a>
+<svg class="sprites" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <defs>
+    <symbol id="mail" viewBox="0 0 24 24"><rect x="2.4" y="4.6" width="19.2" height="14.8" rx="2.5"/><path d="m3.2 6.3 7.5 5.9a2.1 2.1 0 0 0 2.6 0l7.5-5.9"/></symbol>
+    <symbol id="cap" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M.5 8.5 12 3l11.5 5.5L12 14zM5 12l7 3.6 7-3.6v4.7Q12 22.1 5 16.7Z"/><path d="M22 9v7" stroke-width="1.5"/><path d="m21.3 17.5.7-2 .7 2"/></symbol>
+    <symbol id="orcid" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M12 .65a11.35 11.35 0 1 0 0 22.7 11.35 11.35 0 0 0 0-22.7ZM6.35 9H8v8.1H6.35zM6 6.65A1.13 1.13 0 1 1 8.26 6.65 1.13 1.13 0 0 1 6 6.65ZM10.1 6.6h3.62c3.65 0 5.68 2.23 5.68 5.18s-1.96 5.32-5.78 5.32H10.1Zm1.67 1.5v7.5h1.94c2.65 0 3.94-1.61 3.94-3.82s-1.34-3.68-3.98-3.68Z"/></symbol>
+    <symbol id="github" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 .9a11.37 11.37 0 0 0-3.59 22.16c.57.11.78-.24.78-.54v-2.11c-3.17.69-3.84-1.35-3.84-1.35-.52-1.31-1.26-1.66-1.26-1.66-1.04-.7.08-.7.08-.7 1.14.08 1.74 1.18 1.74 1.18 1.02 1.74 2.67 1.24 3.32.95.1-.74.4-1.24.72-1.52-2.53-.3-5.19-1.27-5.19-5.63 0-1.24.44-2.26 1.17-3.06-.12-.29-.5-1.45.11-3.02 0 0 .96-.31 3.13 1.17a10.8 10.8 0 0 1 5.7 0C17.04 5.29 18 5.6 18 5.6c.62 1.57.23 2.73.11 3.02.73.8 1.17 1.82 1.17 3.06 0 4.37-2.66 5.32-5.2 5.6.41.36.77 1.05.77 2.14v3.1c0 .3.21.66.79.54A11.37 11.37 0 0 0 12 .9Z"/></symbol>
+    <symbol id="moon" viewBox="0 0 24 24"><path d="M20.9 14.3A9.1 9.1 0 0 1 9.7 3.1a9.1 9.1 0 1 0 11.2 11.2Z"/></symbol>
+    <symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.5"/><path d="M12 1v2M12 21v2M1 12h2m18 0h2M4.2 4.2l1.5 1.5m12.6 12.6 1.5 1.5m0-15.6-1.5 1.5M5.7 18.3l-1.5 1.5"/></symbol>
+    <symbol id="chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="bars" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+    <symbol id="search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7.1"/><path d="m16 16 5 5"/></symbol>
+    <symbol id="file" viewBox="0 0 24 24"><path d="M6.5 2.7H14l5.5 5.4v11.2a2 2 0 0 1-2 2h-11a2 2 0 0 1-2-2V4.7a2 2 0 0 1 2-2ZM14 3v5.4h5M8.5 12h7m-7 4h5"/></symbol>
+    <symbol id="cite" viewBox="0 0 24 24"><path d="M9.5 3c-3.7 0-3.4 2-3.4 4.6S6 11.5 3 12c3 .5 3.1 1.8 3.1 4.4S5.8 21 9.5 21M14.5 3c3.7 0 3.4 2 3.4 4.6s.1 3.9 3.1 4.4c-3 .5-3.1 1.8-3.1 4.4s.3 4.6-3.4 4.6"/></symbol>
+    <symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M15 5V4a1.5 1.5 0 0 0-1.5-1.5H4A1.5 1.5 0 0 0 2.5 4v9.5A1.5 1.5 0 0 0 4 15h1.1"/></symbol>
+    <symbol id="check" viewBox="0 0 24 24"><path d="m4 13 5 5L20 6"/></symbol>
+    <symbol id="note" viewBox="0 0 24 24"><path d="M3 5h18M3 10h14M3 15h18M3 20h10"/></symbol>
+    <symbol id="plus" viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></symbol>
+    <symbol id="signature" viewBox="-2 -4 248 69">
+      <g stroke="currentColor" fill="none" stroke-width="2.55" stroke-linecap="round" stroke-linejoin="round" transform="translate(11 3) rotate(-4 105 25) skewX(-15)">
+        <path d="M1 12Q2 16 19 11Q30 8 34 10C37 12 10 31 4 39C19 34 29 32 41 35" stroke-width="3"/>
+        <path d="M20 31Q33 31 42 13C47-2 37 7 36 20L33 34C41 19 47 20 44 29S49 34 55 24C49 39 57 34 64 25M63 24C60 42 73 28 74 23C73 38 68 53 61 52C53 49 73 34 81 26M82 23C73 41 91 30 92 23C90 33 94 36 101 27"/>
+        <path d="M110 25C106 18 97 26 98 31C100 36 109 27 110 23C108 38 116 30 120 23L118 32C132 14 129 27 129 30Q131 35 140 24"/>
+        <path d="M56 16l1-1" stroke-width="3.3"/>
+        <path d="M141 19C135 13 150-1 148 11C141 58 157 17 160 15C161 16 156 58 171 22Q181 1 186 6C190 10 180 14 173 17" stroke-width="3"/>
+        <path d="M186 26C184 19 173 26 173 32C176 36 184 28 186 23C183 40 193 29 196 23L194 33C201 22 206 20 205 28Q203 38 213 26M222 25C220 20 212 24 211 31Q212 37 223 24C218 44 217 52 210 51C200 49 221 34 231 29"/>
+        <path d="M115 43C156 37 191 35 208 36" stroke-width="1.25"/>
+      </g>
+    </symbol>
+  </defs>
+</svg>
+<header class="topbar">
+  <div class="wrap navigation">
+    <a class="wordmark" href="#about" aria-label="Zhiyuan Wang, home"><svg aria-hidden="true" viewBox="-1 0 246 62"><use href="#signature" width="246" height="62"/></svg></a>
+    <nav id="navigation" aria-label="Main navigation">
+      <a href="#about" aria-current="location">About</a>
+      <a href="#research">Research</a>
+      <a href="#news">News</a>
+      <a href="#publications">Publications</a>
+      <div class="more">
+        <button class="more-toggle" aria-expanded="false" aria-controls="secondary-nav">More <svg class="icon" aria-hidden="true"><use href="#chevron"/></svg></button>
+        <div id="secondary-nav" hidden>
+          <a href="#education">Education</a>
+          <a href="#awards">Honors &amp; Awards</a>
+          <a href="#service">Academic Service</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </div>
+    </nav>
+    <div class="utilities">
+      <button id="switch-theme" class="icon-button" aria-label="Switch to dark mode" title="Switch to dark mode">
+        <svg class="icon moon" aria-hidden="true"><use href="#moon"/></svg>
+        <svg class="icon sun" aria-hidden="true"><use href="#sun"/></svg>
+      </button>
+      <button id="hamburger" class="icon-button" aria-label="Open navigation" aria-controls="navigation" aria-expanded="false"><svg aria-hidden="true" class="icon"><use href="#bars"/></svg></button>
+    </div>
+  </div>
+</header>
+<main id="main">
+  <section id="about" aria-labelledby="profile-name">
+    <div class="hero wrap">
+      <div class="hero-art">
+        <img class="harbour" src="assets/harbour.webp" width="1983" height="793" alt="" fetchpriority="high">
+        <div class="portrait"><img width="1958" height="2447" fetchpriority="high" src="assets/portrait.webp" alt="Zhiyuan Wang"></div>
+      </div>
+      <div class="bio">
+        <h1 id="profile-name">Zhiyuan Wang</h1>
+        <p>I’m a first-year PhD student in the Department of Data Science at <a href="https://www.cityu.edu.hk/" target="_blank" rel="noopener">City University of Hong Kong</a>, advised by <a href="https://scholar.google.com/citations?user=lYK0wlsAAAAJ&amp;hl=en" target="_blank" rel="noopener">Prof. Kaidi Xu</a>.</p>
+        <p>My research focuses on <strong>uncertainty quantification</strong> and <strong>conformal prediction</strong>. I study when AI systems should answer a question, abstain, or defer to a specialist.</p>
+        <div class="socials">
+          <a href="mailto:yhzywang@gmail.com" class="email primary"><svg class="icon" aria-hidden="true"><use href="#mail"/></svg>Email</a>
+          <a href="https://scholar.google.com/citations?user=q7U_C7wAAAAJ&amp;hl=zh-CN" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#cap"/></svg>Google Scholar</a>
+          <a href="https://github.com/Zhiyuan-GG" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#github"/></svg>GitHub</a>
+          <a href="https://orcid.org/0009-0009-3835-4596" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#orcid"/></svg>ORCID</a>
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="wrap">
+    <div class="overview">
+      <section id="research" aria-labelledby="research-title">
+        <div class="section-head"><h2 id="research-title">Research</h2></div>
+        <div class="topics" id="topics"></div>
+      </section>
+      <section id="news" aria-labelledby="news-title">
+        <div class="section-head"><h2 id="news-title">News</h2><button type="button" class="link-button" id="news-toggle" aria-expanded="false" aria-controls="timeline">View all <svg class="icon" aria-hidden="true"><use href="#chevron"/></svg></button></div>
+        <ol id="timeline" class="timeline"></ol>
+      </section>
+    </div>
+    <section id="publications" aria-labelledby="works-title">
+      <div class="section-head">
+        <h2 id="works-title">Selected Publications</h2>
+        <div class="search-box"><svg class="icon" aria-hidden="true"><use href="#search"/></svg><input type="search" id="search-field" aria-label="Search publications" autocomplete="off" placeholder="Search papers"></div>
+      </div>
+      <div class="pub-tools">
+        <div class="filters" role="group" aria-label="Filter by year or status">
+          <button data-filter="all" aria-pressed="true">All</button>
+          <button data-filter="preprint" aria-pressed="false">Preprints</button>
+          <button data-filter="2026" aria-pressed="false">2026</button>
+          <button data-filter="2025" aria-pressed="false">2025</button>
+          <button data-filter="2024" aria-pressed="false">2024</button>
+        </div>
+        <p class="author-notes"><span>† Equal contribution</span><span>* Corresponding author</span></p>
+      </div>
+      <div id="topic-state" hidden><button type="button" class="clear-topic" aria-label="Remove topic filter"></button><button type="button" id="see-all">Show all papers</button><p id="topic-overview"></p></div>
+      <div role="status" id="pub-count" class="sr-only"></div>
+      <div id="papers"></div>
+      <div id="zero-results" hidden><p>No papers match those filters.</p><button type="button" class="link-button" id="clear-search">Clear search and filters</button></div>
+    </section>
+    <div class="background">
+      <section id="education" aria-labelledby="education-title">
+        <div class="section-head"><h2 id="education-title">Education</h2></div>
+        <ol class="studies">
+          <li>
+            <time datetime="2026-09">Sep 2026 – Present</time>
+            <h3>City University of Hong Kong</h3>
+            <p>PhD in Data Science</p>
+            <p>Advised by <a href="https://scholar.google.com/citations?user=lYK0wlsAAAAJ&amp;hl=en" target="_blank" rel="noopener">Prof. Kaidi Xu</a></p>
+          </li>
+          <li>
+            <time datetime="2023-09">Sep 2023 – Jun 2026</time>
+            <h3>University of Electronic Science and Technology of China</h3>
+            <p>Master’s in Computer Science and Technology</p>
+            <p>Advised by <a href="https://scholar.google.com/citations?user=BWGQt3YAAAAJ&amp;hl=en" target="_blank" rel="noopener">Prof. Xiaoshuang Shi</a>, Trust Intelligent Medical (TIM) Lab</p>
+          </li>
+          <li>
+            <time datetime="2019-09">Sep 2019 – Jun 2023</time>
+            <h3>Chongqing University of Posts and Telecommunications</h3>
+            <p>Bachelor’s in Internet of Things Engineering</p>
+            <p>Honours · Ranked 1st of 154</p>
+          </li>
+        </ol>
+      </section>
+      <section id="awards" aria-labelledby="awards-title">
+        <div class="section-head"><h2 id="awards-title">Honors &amp; Awards</h2></div>
+        <ul id="honors"></ul>
+      </section>
+    </div>
+    <section id="service" aria-labelledby="service-title">
+      <div class="section-head"><h2 id="service-title">Academic Service</h2></div>
+      <div class="service-items">
+        <div><h3>Conference program committees</h3><p>ICLR, NeurIPS, ACL, EMNLP, NAACL, EACL, AACL, AAAI, ACM MM, WWW, IJCAI, ICASSP, CIKM</p></div>
+        <div><h3>Journal reviewing</h3><p id="journals"></p></div>
+      </div>
+    </section>
+  </div>
+  <noscript>
+    <div class="wrap plain-profile">
+      {{ content }}
+    </div>
+  </noscript>
+</main>
+<footer id="contact">
+  <div class="wrap">
+    <h2>Get in touch</h2>
+    <p>I’m always happy to discuss research and potential collaborations.</p>
+    <div class="email-line"><a href="mailto:yhzywang@gmail.com">yhzywang@gmail.com</a><button type="button" id="copy-address" title="Copy email address" aria-label="Copy email address" class="icon-button"><svg class="icon" aria-hidden="true"><use href="#copy"/></svg></button></div>
+    <div class="colophon"><span>© 2026 Zhiyuan Wang</span><a href="#about">Back to top</a></div>
+  </div>
+</footer>
+<dialog id="citation" aria-labelledby="cite-heading">
+  <div class="dialog-body">
+    <div class="dialog-top"><h2 id="cite-heading">BibTeX</h2><button type="button" class="icon-button" aria-label="Close citation" id="close-cite"><svg class="icon" aria-hidden="true"><use href="#close"/></svg></button></div>
+    <pre tabindex="0" id="bibtex"></pre>
+    <div class="dialog-actions"><a id="save-cite" download>Download .bib</a><button type="button" id="copy-cite" class="primary"><svg class="icon" aria-hidden="true"><use href="#copy"/></svg>Copy BibTeX</button></div>
+    <span class="sr-only" role="status" id="cite-feedback"></span>
+  </div>
+</dialog>
+<div id="message" role="status"></div>
+</body>
+</html>
