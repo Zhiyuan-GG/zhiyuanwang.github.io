@@ -1,6 +1,5 @@
 ---
 permalink: /
-layout: profile
 title: ""
 excerpt: ""
 author_profile: true
