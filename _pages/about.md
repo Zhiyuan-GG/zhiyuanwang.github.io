@@ -51,9 +51,9 @@ I am very excited about potential collaboration opportunities! If you share simi
 
 # 📚 Selected Publications 
 (\*corresponding author; $^\dagger$equal contribution)
-1. **Zhiyuan Wang**$^\dagger$, Ximu Zeng$^\dagger$, Zijun Jia, Jiangzhang Gan, Kaidi Xu. Risk-Calibrated Evidence Retention for Offline Databases. *Arxiv Incoming*</span>.
+1. **Zhiyuan Wang**$^\dagger$, Ximu Zeng$^\dagger$, Zijun Jia, Jiangzhang Gan, Kaidi Xu. Risk-Calibrated Evidence Retention for Offline Databases. <span style="color:red">*Arxiv Incoming*</span>.
 
-1. **Zhiyuan Wang**, Yuanchang Ye, Jiahao Yuan, Jinghao Duan, Xiaoshuang Shi, Weijun Xie, Ye Wei, Kaidi Xu. Predictable Prefix Expansion under Non-Monotonic Loss for Selective Prediction in Large Language Models. *Arxiv Incoming*</span>.
+1. **Zhiyuan Wang**, Yuanchang Ye, Jiahao Yuan, Jinghao Duan, Xiaoshuang Shi, Weijun Xie, Ye Wei, Kaidi Xu. Predictable Prefix Expansion under Non-Monotonic Loss for Selective Prediction in Large Language Models. <span style="color:red">*Arxiv Incoming*</span>.
 
 1. Yuanchang Ye, **Zhiyuan Wang**, Hao Cheng, Weiyu Chen, Bhavya Kailkhura, Yu Liu, Kaidi Xu. [Score-Stratified Risk Control for Large Language Models under Distribution Shift](https://arxiv.org/abs/2612.33482). <span style="color:red">*Preprint*</span>, 2026.
 
