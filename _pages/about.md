@@ -51,6 +51,8 @@ I am very excited about potential collaboration opportunities! If you share simi
 
 # 📚 Selected Publications 
 (\*corresponding author; $^\dagger$equal contribution)
+1. Beining Xu, Qiang Ma, Jiahao Yuan, Sichen Wang, Chengxi Kuang, Yixin Yang, **Zhiyuan Wang**\*, Kaidi Xu\*. How Many Answers Should We Retry? The Limits of Re-optimization after Conformal Calibration. <span style="color:red">*Arxiv Incoming*</span>.
+
 1. **Zhiyuan Wang**$^\dagger$, Ximu Zeng$^\dagger$, Zijun Jia, Jiangzhang Gan, Kaidi Xu. Risk-Calibrated Evidence Retention for Offline Databases. <span style="color:red">*Arxiv Incoming*</span>.
 
 1. **Zhiyuan Wang**, Yuanchang Ye, Jiahao Yuan, Jinghao Duan, Xiaoshuang Shi, Weijun Xie, Ye Wei, Kaidi Xu. Predictable Prefix Expansion under Non-Monotonic Loss for Selective Prediction in Large Language Models. <span style="color:red">*Arxiv Incoming*</span>.
